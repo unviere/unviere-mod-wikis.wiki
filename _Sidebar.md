@@ -1,4 +1,4 @@
-[home](url)
+[home](https://github.com/unviere/unviere-mod-wikis/wiki/Home)
 
 * tests
-  * [test](url)
+  * [test](https://github.com/unviere/unviere-mod-wikis/wiki/Test)
