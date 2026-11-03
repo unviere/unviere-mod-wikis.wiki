@@ -1,6 +1,10 @@
 [home](https://github.com/unviere/unviere-mod-wikis/wiki/Home)
 
-* tests
-  * [test](https://github.com/unviere/unviere-mod-wikis/wiki/Test)
-  * guides
-  * [guide](https://github.com/unviere/unviere-mod-wikis/wiki/Test)
+<details>
+  <sumary>tests</sumary>
+  [test](https://github.com/unviere/unviere-mod-wikis/wiki/Test)
+  <details>
+    <sumary>guides</sumary>
+    [guide](https://github.com/unviere/unviere-mod-wikis/wiki/Test)
+  </details>
+</details>
